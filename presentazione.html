@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="utf-8" />
+    <title>La mia Presentazione Reveal.js</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.5.0/reveal.min.css"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.5.0/theme/black.min.css"
+      id="theme"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.7.0/styles/monokai.min.css"
+    />
+  </head>
+
+  <body>
+    <div class="reveal">
+<div class="slides">
+
+    <section>
+        <h2>1. Immagine Standard</h2>
+        <p>Inserita con il tag HTML <code>&lt;img&gt;</code></p>
+        <img src="https://images.unsplash.com/photo-1542831371-29b0f74f9713?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+             class="r-stretch" 
+             alt="Codice su schermo">
+        <p><small>Un'immagine centrata nel flusso del testo.</small></p>
+    </section>
+
+    <section data-background-image="https://images.unsplash.com/photo-1451187580459-43490279c0fa?ixlib=rb-4.0.3&auto=format&fit=crop&w=1600&q=80">
+        <h2 style="color: white; text-shadow: 2px 2px 4px #000;">Sfondo Full Screen</h2>
+        <p style="color: white; text-shadow: 2px 2px 4px #000;">
+            L'attributo <code>data-background-image</code> fa tutto il lavoro.
+        </p>
+    </section>
+
+    <section data-background-image="https://images.unsplash.com/photo-1497215728101-856f4ea42174?ixlib=rb-4.0.3&auto=format&fit=crop&w=1600&q=80" 
+             data-background-opacity="0.3">
+        <h2>Sfondo Opaco</h2>
+        <p>Abbiamo aggiunto <code>data-background-opacity="0.3"</code>.</p>
+        <p>Ora il testo nero è perfettamente leggibile!</p>
+    </section>
+
+    <section>
+        <h3>Layout a 2 Colonne</h3>
+        <div style="display: flex; align-items: center; justify-content: center;">
+            
+            <div style="flex: 1; text-align: left; padding-right: 20px;">
+                <p>A volte vuoi spiegare un concetto mentre mostri un'immagine a lato.</p>
+                <ul>
+                    <li>Ordinato</li>
+                    <li>Pulito</li>
+                    <li>Professionale</li>
+                </ul>
+            </div>
+
+            <div style="flex: 1;">
+                <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+                     style="border-radius: 15px; box-shadow: 0 0 10px rgba(0,0,0,0.5);">
+            </div>
+        
+        </div>
+    </section>
+
+    <section>
+        <h2>Supporta anche le GIF!</h2>
+        <img src="https://media.giphy.com/media/du3J3cXyzhj75IOgvA/giphy.gif" width="400">
+        <p>Per dare vita alla presentazione.</p>
+    </section>
+
+</div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.5.0/reveal.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.5.0/plugin/highlight/highlight.min.js"></script>
+
+    <script>
+      Reveal.initialize({
+        hash: true, // Aggiunge il numero slide all'URL
+        slideNumber: true, // Mostra il numero della pagina
+        controls: true, // Mostra le frecce di navigazione
+        progress: true, // Mostra la barra di progresso
+
+        // Carica i plugin (in questo caso, l'evidenziatore di codice)
+        plugins: [RevealHighlight],
+      });
+    </script>
+  </body>
+</html>
